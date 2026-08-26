@@ -28,7 +28,8 @@ binnedOverallAidPoisson <- function(data) {
     all_cause_deaths ~ is_q2_overall + is_q3_overall + is_q4_overall | location_name,
     offset = ~log(population),
     family = poisson(),
-    data = data
+    data = data,
+    cluster = ~location_name
   )
   return(model)
 }
@@ -57,12 +58,13 @@ binnedByYearAidNB <- function(data) {
   model <- fenegbin(
     all_cause_deaths ~ is_q2_by_year + is_q3_by_year + is_q4_by_year | location_name,
     offset = ~log(population),
-    data = data
+    data = data,
+    cluster = ~location_name
   )
   return(model)
 }
 
-print(summary(binnedOverallAidPoisson(df)))
+print(summary(binnedByYearAidNB(df)))
 
 
 

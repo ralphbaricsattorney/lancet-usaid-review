@@ -1,3 +1,47 @@
+# ── OS / editor cruft ─────────────────────────────────────────────────────
+.DS_Store
+._*
+.idea/
+.vscode/
+*.swp
+*~
+
+# ── Secrets ───────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials
+credentials.json
+
+# ── Python ────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ── R ─────────────────────────────────────────────────────────────────────
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+
+# ── Claude Code local state ───────────────────────────────────────────────
+.claude/settings.local.json
+
+# ── Project-specific ──────────────────────────────────────────────────────
+*.iml
+
+# ── Standard Python template (pre-existing) ───────────────────────────────
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
